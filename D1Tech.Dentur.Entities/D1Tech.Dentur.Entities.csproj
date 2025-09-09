@@ -1,0 +1,54 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Concretes\Alcohol.cs" />
+    <Compile Remove="Concretes\CashUpperGroup.cs" />
+    <Compile Remove="Concretes\Company.cs" />
+    <Compile Remove="Concretes\CompanyMenuPrice.cs" />
+    <Compile Remove="Concretes\CompanyPriceSettings.cs" />
+    <Compile Remove="Concretes\CompanyTransaction.cs" />
+    <Compile Remove="Concretes\CompanyType.cs" />
+    <Compile Remove="Concretes\Driver.cs" />
+    <Compile Remove="Concretes\Ekstra.cs" />
+    <Compile Remove="Concretes\Guest.cs" />
+    <Compile Remove="Concretes\Hall.cs" />
+    <Compile Remove="Concretes\Layout.cs" />
+    <Compile Remove="Concretes\LayoutBlock.cs" />
+    <Compile Remove="Concretes\Menu.cs" />
+    <Compile Remove="Concretes\MenuCategory.cs" />
+    <Compile Remove="Concretes\MenuItem.cs" />
+    <Compile Remove="Concretes\MenuPayment.cs" />
+    <Compile Remove="Concretes\MenuPeopleCount.cs" />
+    <Compile Remove="Concretes\MPCReservation.cs" />
+    <Compile Remove="Concretes\Order.cs" />
+    <Compile Remove="Concretes\OrderHistory.cs" />
+    <Compile Remove="Concretes\OrderItem.cs" />
+    <Compile Remove="Concretes\OrderItemEkstra.cs" />
+    <Compile Remove="Concretes\Price.cs" />
+    <Compile Remove="Concretes\Region.cs" />
+    <Compile Remove="Concretes\Reservation.cs" />
+    <Compile Remove="Concretes\ReservationMenuItem.cs" />
+    <Compile Remove="Concretes\ReservationRequest.cs" />
+    <Compile Remove="Concretes\ReservationTable.cs" />
+    <Compile Remove="Concretes\Staff.cs" />
+    <Compile Remove="Concretes\StaffAbility.cs" />
+    <Compile Remove="Concretes\StaffTransaction.cs" />
+    <Compile Remove="Concretes\StaffType.cs" />
+    <Compile Remove="Concretes\StockItem.cs" />
+    <Compile Remove="Concretes\Table.cs" />
+    <Compile Remove="Concretes\Transfer.cs" />
+    <Compile Remove="Concretes\TransferPoint .cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\D1Tech.Core\D1Tech.Core.csproj" />
+  </ItemGroup>
+
+</Project>

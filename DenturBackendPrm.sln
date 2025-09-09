@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Dentur.API", "D1Tech.Dentur.API\D1Tech.Dentur.API.csproj", "{32BEB53E-30A5-4D02-A446-55BD22FC907B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Dentur.Data", "D1Tech.Dentur.Data\D1Tech.Dentur.Data.csproj", "{339D84C4-D7F4-44F2-87EF-E845614D0606}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Dentur.Service", "D1Tech.Dentur.Service\D1Tech.Dentur.Service.csproj", "{6F592707-36FB-4AA1-920D-22B71D3DA888}"
+	ProjectSection(ProjectDependencies) = postProject
+		{339D84C4-D7F4-44F2-87EF-E845614D0606} = {339D84C4-D7F4-44F2-87EF-E845614D0606}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Dentur.Shared", "D1Tech.Dentur.Shared\D1Tech.Dentur.Shared.csproj", "{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Core", "D1Tech.Core\D1Tech.Core.csproj", "{050E9267-6235-48D2-B37D-AEA94A646169}"
+	ProjectSection(ProjectDependencies) = postProject
+		{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE} = {7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "D1Tech.Dentur.Entities", "D1Tech.Dentur.Entities\D1Tech.Dentur.Entities.csproj", "{F698D929-5659-4B92-AF86-C8116BF05544}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32BEB53E-30A5-4D02-A446-55BD22FC907B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32BEB53E-30A5-4D02-A446-55BD22FC907B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32BEB53E-30A5-4D02-A446-55BD22FC907B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32BEB53E-30A5-4D02-A446-55BD22FC907B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{339D84C4-D7F4-44F2-87EF-E845614D0606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{339D84C4-D7F4-44F2-87EF-E845614D0606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{339D84C4-D7F4-44F2-87EF-E845614D0606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{339D84C4-D7F4-44F2-87EF-E845614D0606}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F592707-36FB-4AA1-920D-22B71D3DA888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F592707-36FB-4AA1-920D-22B71D3DA888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F592707-36FB-4AA1-920D-22B71D3DA888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F592707-36FB-4AA1-920D-22B71D3DA888}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7968C1A1-A33D-4AE2-BEBA-41DAC79C5CDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{050E9267-6235-48D2-B37D-AEA94A646169}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{050E9267-6235-48D2-B37D-AEA94A646169}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{050E9267-6235-48D2-B37D-AEA94A646169}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{050E9267-6235-48D2-B37D-AEA94A646169}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F698D929-5659-4B92-AF86-C8116BF05544}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F698D929-5659-4B92-AF86-C8116BF05544}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F698D929-5659-4B92-AF86-C8116BF05544}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F698D929-5659-4B92-AF86-C8116BF05544}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D3951C4-F515-499A-B893-29231755EFED}
+	EndGlobalSection
+EndGlobal
